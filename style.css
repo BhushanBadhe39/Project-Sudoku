@@ -1,0 +1,51 @@
+body{
+    caret-color: transparent;
+    cursor:default;
+}
+h1,h3{
+    text-align: center;
+}
+#error{
+    color: red;
+}
+#board{
+    width: 450px;
+    height: 450px;
+    display: flex;
+    justify-self: center;
+    flex-wrap: wrap;
+}
+#numbers{
+    width: 450px;
+    height: 50px;
+    display: flex;
+    justify-self: center;
+    flex-wrap: wrap;
+}
+.tile{
+    width: 46px;
+    height: 46px;
+    border: 1px solid black;
+    margin: 0 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lockedTile{
+    background-color: gray;
+}
+.inputTile{
+    background-color: gainsboro;
+}
+.selectedTile{
+    background-color: gainsboro;
+    width: 44px;
+    height: 44px;
+    border: 2px solid black;
+}
+.correctTile{
+    background-color: chartreuse;
+}
+.wrongTile{
+    background-color: coral;
+}
